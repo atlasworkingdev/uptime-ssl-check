@@ -1,0 +1,30 @@
+{
+  "name": "uptime-ssl-check",
+  "version": "1.0.0",
+  "description": "Check that your sites are up, fast and on a valid SSL certificate: expiry date, hostname mismatch, self-signed certs, HTTP errors and slow responses. Ready for a cron job.",
+  "type": "module",
+  "bin": {
+    "uptime-ssl-check": "bin/uptime-ssl-check.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ssl",
+    "tls",
+    "certificate",
+    "uptime",
+    "monitoring",
+    "https",
+    "cron",
+    "expiry"
+  ],
+  "license": "MIT"
+}
